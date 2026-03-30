@@ -1,0 +1,7 @@
+{:paths ["src"]
+ :deps {org.clojure/clojure {:mvn/version "1.12.0"}
+        org.clojure/data.xml {:mvn/version "0.2.0-alpha9"}
+        clj-http/clj-http {:mvn/version "3.13.0"}
+        cheshire/cheshire {:mvn/version "5.13.0"}}
+ :aliases
+ {:run {:main-opts ["-m" "ai-papers.core"]}}}
